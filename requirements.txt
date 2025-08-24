@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+facenet-pytorch
+numpy
+vidstab
+deepface
+tf-keras
